@@ -1,0 +1,89 @@
+{
+  "browser": "159.0.4402.72",
+  "results": [
+    {
+      "state": "before",
+      "width": 375,
+      "queryTop": 525.84375,
+      "overflow": false,
+      "headingHeight": 222.4375,
+      "first": "query",
+      "focus": "solid",
+      "clay": 1,
+      "beginner": 2,
+      "empty": 0,
+      "reset": 3,
+      "errors": []
+    },
+    {
+      "state": "before",
+      "width": 1280,
+      "queryTop": 623.796875,
+      "overflow": false,
+      "headingHeight": 316.40625,
+      "first": "query",
+      "focus": "solid",
+      "clay": 1,
+      "beginner": 2,
+      "empty": 0,
+      "reset": 3,
+      "errors": []
+    },
+    {
+      "state": "before",
+      "width": 320,
+      "queryTop": 553.734375,
+      "overflow": false,
+      "headingHeight": 222.4375,
+      "first": "query",
+      "focus": "solid",
+      "clay": 1,
+      "beginner": 2,
+      "empty": 0,
+      "reset": 3,
+      "errors": []
+    },
+    {
+      "state": "after",
+      "width": 375,
+      "queryTop": 428.515625,
+      "overflow": false,
+      "headingHeight": 125.109375,
+      "first": "query",
+      "focus": "solid",
+      "clay": 1,
+      "beginner": 2,
+      "empty": 0,
+      "reset": 3,
+      "errors": []
+    },
+    {
+      "state": "after",
+      "width": 1280,
+      "queryTop": 465.578125,
+      "overflow": false,
+      "headingHeight": 158.1875,
+      "first": "query",
+      "focus": "solid",
+      "clay": 1,
+      "beginner": 2,
+      "empty": 0,
+      "reset": 3,
+      "errors": []
+    },
+    {
+      "state": "after",
+      "width": 320,
+      "queryTop": 498.109375,
+      "overflow": false,
+      "headingHeight": 166.8125,
+      "first": "query",
+      "focus": "solid",
+      "clay": 1,
+      "beginner": 2,
+      "empty": 0,
+      "reset": 3,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common Ground — workshop finder specimen</title>
+<style>
+:root{font:18px/1.55 system-ui,sans-serif;color:#183c31;background:#f6f2e9}*{box-sizing:border-box}body{margin:0}main{max-width:1120px;margin:auto;padding:clamp(24px,6vw,80px)}header{border-top:6px solid #183c31;padding-top:24px}.eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.75rem;font-weight:750}h1{font-family:Georgia,serif;font-size:clamp(2.25rem,6vw,4.5rem);line-height:1.03;letter-spacing:-.045em;max-width:800px;margin:24px 0}header p{max-width:580px}form{margin:40px 0 16px;display:flex;align-items:end;gap:16px;flex-wrap:wrap}label{display:grid;gap:8px;flex:1;min-width:200px;font-weight:650}input,button{font:inherit;border:2px solid #183c31;border-radius:4px;padding:12px;min-height:48px}input{width:100%;background:#fffef9;color:#183c31}button{background:#183c31;color:#fffef9;cursor:pointer}:focus-visible{outline:3px solid #a1421b;outline-offset:4px}ol{list-style:none;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}li{padding:24px;background:#fffef9;border:1px solid #b8c3b7;border-top:4px solid #183c31}li[hidden]{display:none}h2{font-family:Georgia,serif;font-size:1.8rem;line-height:1.15;margin:12px 0}small{display:block}footer{margin-top:48px;border-top:1px solid #b8c3b7;padding-top:16px;font-size:.8rem}#status{min-height:28px}
+</style>
+<main>
+<header><div class="eyebrow">Common Ground · fictional community studio</div><h1>Make something.<br>Meet someone.</h1><p>Find a small workshop for a slower afternoon. Compare activities, choose your pace, and try something new.</p></header>
+<form role="search" id="filters"><label for="query">Find a workshop<input id="query" type="search" placeholder="Try clay or beginner" autocomplete="off"></label><button type="reset">Show all</button></form>
+<p id="status" role="status" aria-live="polite">3 workshops shown.</p>
+<ol id="events" aria-label="Workshops">
+<li><small>01 / Clay · Beginner</small><h2>A bowl of your own</h2><p>Shape a small bowl by hand. Tools and clay are provided in this sample session.</p><p>Saturday · 10:00–12:00<br>Sample date: January 9, 2027</p></li>
+<li><small>02 / Print · Beginner</small><h2>Print a little joy</h2><p>Explore simple paper printing with everyday textures and a shared worktable.</p><p>Saturday · 14:00–16:00<br>Sample date: January 9, 2027</p></li>
+<li><small>03 / Garden · All levels</small><h2>A greener windowsill</h2><p>Learn potting basics and plan a small herb garden for a sunny corner.</p><p>Sunday · 11:00–12:30<br>Sample date: January 10, 2027</p></li>
+</ol>
+<footer>Design specimen only. Events are fictional; this page does not accept bookings.</footer>
+</main>
+<script>
+const query = document.querySelector('#query');
+const cards = [...document.querySelectorAll('#events li')];
+function filterWorkshops(value) {
+ const term = value.trim().toLocaleLowerCase();
+ let count = 0;
+ cards.forEach(card => { card.hidden = !card.textContent.toLocaleLowerCase().includes(term); if (!card.hidden) count++; });
+ document.querySelector('#status').textContent = count ? `${count} workshop${count === 1 ? '' : 's'} shown.` : 'No workshops match. Try another word or choose Show all.';
+}
+query.addEventListener('input', () => filterWorkshops(query.value));
+document.querySelector('#filters').addEventListener('submit', event => event.preventDefault());
+document.querySelector('#filters').addEventListener('reset', () => { filterWorkshops(''); });
+</script>
+</html>
